@@ -1,4 +1,4 @@
-# Electric Vehicle Charging Stations in Nanjing
+# Spatial Distribution and Supply-Demand Matching of Electric Vehicle Charging Stations in Nanjing
 # 南京市新能源汽车充电站空间分布与供需分析
 
 [中文](#中文版) | [English](#english-version)
@@ -69,12 +69,12 @@
 
 ### Project Overview
 
-This project analyzes the spatial distribution, service coverage, and supply–demand matching of electric vehicle (EV) charging stations in Nanjing, using Amap POI data, population grid data, and road network data. The workflow includes POI scraping, data cleaning, network service area analysis, population coverage statistics, spatial autocorrelation, and regression modeling, implemented in a Jupyter Notebook.
+This project analyzes the spatial distribution, service coverage, and supply-demand matching of electric vehicle (EV) charging stations in Nanjing, using Amap POI data, population grid data, and road network data. The workflow includes POI scraping, data cleaning, network service area analysis, population coverage statistics, spatial autocorrelation, and regression modeling, implemented in a Jupyter Notebook.
 
 ### Data and Methods
 
 - **Charging station data**: POIs were scraped from the Amap Web API using keywords such as “charging station”, “charging pile”, and “EV charging station” within Nanjing, yielding **5,237 EV charging stations** after deduplication.
-- **Population data**: Population grid data used to estimate service population and street-level population density.
+- **Population data**: Population data used to estimate service population and community-level population density.
 - **Road network data**: Public road network data used for 3 km network service area analysis and road density calculation.
 - **Methods**: GIS spatial analysis, 3 km network service area analysis, spatial overlay, Moran's I spatial autocorrelation, and multiple linear regression.
 
@@ -87,12 +87,12 @@ This project analyzes the spatial distribution, service coverage, and supply–d
    A **3 km network service area analysis** shows that the total service area of charging stations is **2,569.96 km²**, while the total area of Nanjing is **6,580.05 km²**, giving a coverage rate of **39.06%**.
 
 3. **Service population and pressure**  
-   Using population grid data, the average service population per EV charging station in Nanjing is **1,777 people**. Service pressure in the four main urban districts is significantly higher than in other areas. The top three streets with the highest service pressure are:
+   Using population data, the average service population per EV charging station in Nanjing is **1,777 people**. Service pressure in the four main urban districts is significantly higher than in other areas. The top three communities with the highest service pressure are:
    - Meiyuan Xincun Street (26,688 people)
    - Jiankang Road Street (16,522 people)
    - Chaotiangong Street (13,516 people)
 
-   Streets without charging stations include:
+   Communities without charging stations include:
    - Guabu Town (23,735 people)
    - Tangquan Farm (1,433 people)
 
